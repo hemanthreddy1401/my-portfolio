@@ -12,9 +12,9 @@ export const SITE_CONFIG = {
     'Transitioning from 1.5+ year of data operations experience into data analytics — turning raw spreadsheets and structured datasets into clean, reliable, decision-ready insights.',
   contact: {
     // Replace these placeholders with your exact URLs and email address
-    linkedin: 'https://www.linkedin.com/in/your-linkedin-username',
-    github: 'https://github.com/your-github-username',
-    email: 'your.email@example.com',
+    linkedin: 'https://www.linkedin.com/in/sanganahemanth',
+    github: 'https://github.com/hemanthreddy1401',
+    email: 'hemanth19312@gmail.com',
   },
 };
 
